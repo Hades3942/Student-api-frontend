@@ -1,4 +1,5 @@
-const API_BASE_URL = 'http://localhost:8080/api/students';
+const API_BASE_URL = const API = "https://students-api-satb.onrender.com/api/students";
+
 
 document.addEventListener('DOMContentLoaded', () => {
     const studentForm = document.getElementById('studentForm');
