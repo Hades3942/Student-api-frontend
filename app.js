@@ -1,4 +1,4 @@
-const API_BASE_URL ="https://students-api-satb.onrender.com/api/students";
+const API ="https://students-api-satb.onrender.com/api/students";
 
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -11,7 +11,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // Fetch and display all students
     const fetchStudents = async (course = '') => {
         try {
-            const url = course ? `${API_BASE_URL}?course=${course}` : API_BASE_URL;
+            const url = course ? `${API}?course=${course}` : API;
             const response = await fetch(url);
             const students = await response.json();
             displayStudents(students);
@@ -50,7 +50,7 @@ document.addEventListener('DOMContentLoaded', () => {
         };
 
         try {
-            const response = await fetch(API_BASE_URL, {
+            const response = await fetch(API, {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify(studentData)
@@ -73,7 +73,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (!confirm('Are you sure you want to delete this student?')) return;
         
         try {
-            const response = await fetch(`${API_BASE_URL}/${id}`, {
+            const response = await fetch(`${API}/${id}`, {
                 method: 'DELETE'
             });
 
