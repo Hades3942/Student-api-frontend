@@ -1,4 +1,4 @@
-const API_BASE_URL = const API = "https://students-api-satb.onrender.com/api/students";
+const API_BASE_URL ="https://students-api-satb.onrender.com/api/students";
 
 
 document.addEventListener('DOMContentLoaded', () => {
